@@ -1,0 +1,91 @@
+/* src/styles/DatePicker.css */
+
+.react-datepicker-popper {
+  z-index: 20 !important; /* Asegura que el calendario aparezca sobre otros elementos */
+}
+
+.react-datepicker {
+  font-family: 'Poppins', sans-serif !important;
+  border-radius: 0.75rem !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1) !important;
+}
+
+.dark .react-datepicker {
+  background-color: #1e293b !important;
+  border: 1px solid #334155 !important;
+  color: #e2e8f0 !important;
+}
+
+.react-datepicker__header {
+  background-color: #f8fafc !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+  border-top-left-radius: 0.75rem !important;
+  border-top-right-radius: 0.75rem !important;
+}
+
+.dark .react-datepicker__header {
+  background-color: #334155 !important;
+  border-bottom: 1px solid #475569 !important;
+}
+
+.react-datepicker__current-month, .react-datepicker__day-name {
+  color: #0f172a !important;
+  font-weight: 600 !important;
+}
+
+.dark .react-datepicker__current-month, .dark .react-datepicker__day-name {
+  color: #cbd5e1 !important;
+}
+
+.react-datepicker__day {
+  color: #475569 !important;
+  transition: all 0.2s ease-in-out;
+}
+
+.dark .react-datepicker__day {
+  color: #94a3b8 !important;
+}
+
+.react-datepicker__day:hover {
+  background-color: #f1f5f9 !important;
+  border-radius: 9999px !important;
+}
+
+.dark .react-datepicker__day:hover {
+  background-color: #334155 !important;
+}
+
+.react-datepicker__day--selected, .react-datepicker__day--keyboard-selected {
+  background-color: #00A9FF !important; /* Color primario */
+  color: white !important;
+  border-radius: 9999px !important;
+}
+
+.react-datepicker__day--today {
+  font-weight: 700 !important;
+  color: #00A9FF !important;
+}
+
+.react-datepicker__navigation-icon::before {
+  border-color: #64748b !important;
+}
+
+.dark .react-datepicker__navigation-icon::before {
+  border-color: #94a3b8 !important;
+}
+
+/* Estilos para los dropdowns de mes y año */
+.react-datepicker__year-select, .react-datepicker__month-select {
+  padding: 4px;
+  border-radius: 0.5rem;
+  border: 1px solid #e2e8f0;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+.dark .react-datepicker__year-select, .dark .react-datepicker__month-select {
+  border: 1px solid #334155;
+  background-color: #1e293b;
+  color: #cbd5e1;
+}
